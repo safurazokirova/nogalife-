@@ -7,13 +7,13 @@
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <style>
     :root {
-      --bg: #FAF5EE;
-      --card: #FFFFFF;
-      --text: #2B211E;
-      --muted: #7A6B63;
-      --accent: #C86442;
-      --border: #E8DDD2;
-    }
+    --bg: #F3F4F6;
+    --card: #FFFFFF;
+    --text: #18181B;
+    --muted: #6B7280;
+    --accent: #F97316;
+    --border: #E5E7EB;
+  }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg); color: var(--text); padding-bottom: 95px; }
 
@@ -32,7 +32,7 @@
 
     .calc-box {
       margin: 12px 16px; padding: 12px 14px;
-      background: #F2E7DC; border-radius: 14px;
+      background: #E5E7EB; border-radius: 14px;
       display: flex; flex-direction: column; gap: 8px;
     }
     .calc-title { font-size: 13px; font-weight: 700; }
@@ -81,7 +81,7 @@
       display: flex; align-items: center; gap: 6px; padding: 7px 12px;
       border-radius: 10px; border: 1px solid var(--border); background: #fff; font-size: 13px; font-weight: 600; cursor: pointer;
     }
-    .color-btn.active { border-color: var(--accent); background: #FDF0EB; color: var(--accent); }
+    .color-btn.active { border-color: var(--accent); background: #FFF7ED; color: var(--accent); }
     .dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid #ccc; }
 
     .sizes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
@@ -134,16 +134,16 @@
 <body>
 
 <header>
-  <div class="brand">Baref<span>oo</span>t UZ</div>
+<div class="brand">Noga<span>Life</span></div>
   <div style="display:flex;gap:8px;align-items:center;">
     <button class="lang-btn" onclick="openManager()" data-ru="Вопросы" data-uz="Savollar">Вопросы</button>
     <button class="lang-btn" onclick="toggleLang()" id="langBtn">O'zbekcha</button>
   </div>
 </header>
 
-<div style="margin:12px 16px 0;padding:16px;border-radius:16px;background:linear-gradient(135deg,#C86442,#A94F31);color:#fff;">
-  <div style="font-size:17px;font-weight:800;margin-bottom:4px;" data-ru="Анатомическая обувь в Узбекистане" data-uz="O'zbekistondagi anatomik poyabzallar">Анатомическая обувь в Узбекистане</div>
-  <div style="font-size:12px;opacity:0.9;" data-ru="Широкий носок • Гибкая подошва • Доставка по РУз" data-uz="Keng burun qism • Moslashuvchan taglik • Yetkazib berish">Широкий носок • Гибкая подошва • Доставка по РУз</div>
+<div style="margin:12px 16px 0;padding:18px 16px;border-radius:16px;background:linear-gradient(135deg,#18181B 0%,#27272A 60%,#EA580C 100%);color:#fff;">
+  <div style="font-size:17px;font-weight:800;margin-bottom:4px;" data-ru="Здоровье и лёгкость каждого шага" data-uz="Har bir qadamda sog‘liq va yengillik">Здоровье и лёгкость каждого шага</div>
+  <div style="font-size:12px;opacity:0.9;" data-ru="Свобода движений • Не жмут пальцы • Доставка по РУз" data-uz="Erkin harakat • Barmoqlarni siqmaydi • Yetkazib berish">Свобода движений • Не жмут пальцы • Доставка по РУз</div>
 </div>
 
 
@@ -196,15 +196,15 @@
       <select id="deliveryType">
         <option value="Ташкент (курьер)">Доставка по Ташкенту</option>
         <option value="Регионы Узбекистана">Доставка по Узбекистану</option>
-        <option value="Самовывоз (Массив Ялангач, 5)">Самовывоз (Массив Ялангач, 5)</option>
+   <option value="Самовывоз (Юнусабад, 10)">Самовывоз (Юнусабад, 10)</option>
       </select><input type="text" id="custAddress" placeholder="Район, улица, дом, ориентир / Manzil" />
          <div style="background:#f4f6f8; border:1px solid #e0e4e8; border-radius:12px; padding:12px; margin-top:10px; font-size:14px;">
         <div style="font-weight:600; margin-bottom:6px;" data-ru="💳 Оплата переводом на карту (Humo):" data-uz="💳 Karta orqali to‘lov (Humo):">💳 Оплата переводом на карту (Humo):</div>
         <div style="display:flex; justify-content:space-between; align-items:center; background:#fff; padding:8px 10px; border-radius:8px; border:1px dashed #cbd2d9; margin-bottom:6px;">
-          <span style="font-family:monospace; font-size:15px; font-weight:700;">9860 6067 4162 4005</span>
+    <span style="font-family:monospace; font-size:15px; font-weight:700;">9860 6004 3431 4313</span>
           <button type="button" onclick="copyCardNum(this)" style="background:#111; color:#fff; border:none; border-radius:6px; padding:5px 10px; font-size:12px; cursor:pointer;" data-ru="Копировать" data-uz="Nusxalash">Копировать</button>
         </div>
-        <div style="font-size:13px; color:#555; margin-bottom:10px;">Получатель / Qabul qiluvchi: <b>Ruzmamatova Dilnoza</b></div>
+     <div style="font-size:13px; color:#555; margin-bottom:10px;">Получатель / Qabul qiluvchi: <b>Zokirova S.</b></div>
         
         <label style="display:block; font-weight:600; margin-bottom:4px; color:#d93025;" data-ru="📎 Прикрепите скриншот чека (обязательно):" data-uz="📎 To‘lov chekini yuklang (majburiy):">📎 Прикрепите скриншот чека (обязательно):</label>
         <input type="file" id="receiptFile" accept="image/*" style="width:100%; font-size:13px; background:#fff; padding:6px; border-radius:8px; border:1px solid #ccc;" />
@@ -218,7 +218,7 @@
 <script>
   const tg = window.Telegram.WebApp;
   tg.expand();
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzKG0HVyZd5y3veJYwmiw9Gw7QUxSLqcHACGYJq1qOcgqIZaFm4NYJ6H1aIIh4O-9UrsA/exec";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwCrhA40UP1aEjRSgEy6PNTiJ2Wh_w0FdmQXq2QQ9AMBf_6di90-9XqcanXZDOS48w7vw/exec";
 let products = [];
   let lang = 'ru';
 let cart = [];
@@ -250,7 +250,7 @@ async function notifyVisit() {
   const userInfo = u
     ? `${u.first_name || ''} ${u.last_name || ''} (@${u.username || 'без username'}, ID: ${u.id})`
     : 'Гость';
-  const msg = `👀 <b>Новый посетитель в Barefoot UZ</b>\n👤 ${userInfo}`;
+ const msg = `👀 <b>Новый посетитель в NogaLife</b>\n👤 ${userInfo}`;
   try {
     await fetch(SCRIPT_URL, {
       method: 'POST',
@@ -263,7 +263,7 @@ async function notifyVisit() {
 
 
    function openManager() {
-    const url = "https://t." + "me/barefoot_uzb";
+   const url = "https://t." + "me/kulnara63";
     if (tg && tg.openTelegramLink) {
       tg.openTelegramLink(url);
     } else {
@@ -510,9 +510,9 @@ const left = stock - inCart;
   }
 
   const formattedPhone = digits.length === 9 ? `+998${digits}` : `+${digits}`;
-  const finalAddress = delivery.includes('Самовывоз') ? 'Массив Ялангач, 5' : address;
+  const finalAddress = delivery.includes('Самовывоз') ? 'Юнусабад, 10' : address;
 
-  let text = `👟 Новый заказ Barefoot UZ\n\n`;
+  let text = `🛍 Новый заказ NogaLife\n\n`;
   text += `👤 Имя: ${nameClean}\n📞 Телефон: ${formattedPhone}\n🚚 Способ: ${delivery}\n📍 Адрес: ${finalAddress}\n\nТовары:\n`;
   let total = 0;
   cart.forEach((i, idx) => {
@@ -552,7 +552,7 @@ const left = stock - inCart;
   } catch (e) {}
 
   const encodedText = encodeURIComponent(text);
-  const managerUrl = 'https://' + 't.me/barefoot_uzb?text=' + encodedText;
+  const managerUrl = 'https://' + 't.me/kulnara63?text=' + encodedText;
 
   cart = new Array();
   receiptInput.value = '';
@@ -571,7 +571,7 @@ const left = stock - inCart;
 }
 
 function copyCardNum(btn) {
-  navigator.clipboard.writeText('9860606741624005');
+ navigator.clipboard.writeText('9860600434314313');
   const oldText = btn.textContent;
   btn.textContent = lang === 'ru' ? 'Скопировано ✓' : 'Nusxalandi ✓';
   setTimeout(() => { btn.textContent = oldText; }, 2000);
